@@ -20,7 +20,7 @@ header('Location: index.php');
 
     ?>
 
-<div class="col-6 ">
+<div class="col-6 mx-auto">
     <div class="card m-5 shadow-lg p-3 mb-5 bg-body-tertiary rounded">
         
 <form class="m-5" method="POST" >

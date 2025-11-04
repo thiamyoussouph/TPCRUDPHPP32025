@@ -7,10 +7,10 @@
    
     ?>
 
-<div class="col-6 ">
+<div class="col-8 mx-auto">
 
     <div class="card m-5 shadow-lg p-3 mb-5 bg-body-tertiary rounded ">
-        <div class="card-title ">Liste des produits</div>
+        <div class="card-title text-center text-info h1">Liste des produits</div>
         <table class="table">
   <thead>
     <tr>
